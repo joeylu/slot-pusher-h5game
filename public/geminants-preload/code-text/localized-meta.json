@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "defaultLocale": "en-US",
+  "locales": {
+    "en-US": {
+      "title": "Slot Pusher",
+      "brief": "Spin the reels and push for coins.",
+      "description": "Play a classic 3×3 slot and save up to 20 tokens for the coin pusher. Every spin reveals a new board. Drop your tokens a few at a time or hold for the next layout.",
+      "coverUrl": "https://games.halabang.com/games/slot-pusher/0_0_1/meta/cover.jpg",
+      "displayUrl": "https://games.halabang.com/games/slot-pusher/0_0_1/meta/display.jpg"
+    },
+    "zh-CN": {
+      "title": "推虎机",
+      "brief": "转轮赢金币，推币抢大奖。",
+      "description": "拉动经典九宫格老虎机，最多存下 20 枚推币代币。每次转轮停下，推币台都会换一个盘面。看准位置分批投币，或留到下一盘再玩。",
+      "coverUrl": "https://games.halabang.com/games/slot-pusher/0_0_1/meta/cover.jpg",
+      "displayUrl": "https://games.halabang.com/games/slot-pusher/0_0_1/meta/display.jpg"
+    }
+  }
+}

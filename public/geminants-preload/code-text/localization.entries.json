@@ -1,0 +1,1253 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "system:controls.move": {
+      "values": {
+        "en-US": {
+          "value": "Move",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "移动",
+          "translated": true
+        }
+      }
+    },
+    "system:controls.jump": {
+      "values": {
+        "en-US": {
+          "value": "Jump",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "跳跃",
+          "translated": true
+        }
+      }
+    },
+    "system:controls.aim": {
+      "values": {
+        "en-US": {
+          "value": "Aim",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "瞄准",
+          "translated": true
+        }
+      }
+    },
+    "system:controls.fire": {
+      "values": {
+        "en-US": {
+          "value": "Fire",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "射击",
+          "translated": true
+        }
+      }
+    },
+    "system:controls.primary": {
+      "values": {
+        "en-US": {
+          "value": "Primary action",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "主要动作",
+          "translated": true
+        }
+      }
+    },
+    "system:controls.secondary": {
+      "values": {
+        "en-US": {
+          "value": "Secondary action",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "次要动作",
+          "translated": true
+        }
+      }
+    },
+    "system:controls.download": {
+      "values": {
+        "en-US": {
+          "value": "Download Geminants",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "下载 Geminants",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.title": {
+      "values": {
+        "en-US": {
+          "value": "Settings",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "设置",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.close": {
+      "values": {
+        "en-US": {
+          "value": "Close",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "关闭",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.motion": {
+      "values": {
+        "en-US": {
+          "value": "Motion Tilt",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "体感倾斜",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.music": {
+      "values": {
+        "en-US": {
+          "value": "Music",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "音乐",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.sfx": {
+      "values": {
+        "en-US": {
+          "value": "Sound Effects",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "音效",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.language": {
+      "values": {
+        "en-US": {
+          "value": "Language",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "语言",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.on": {
+      "values": {
+        "en-US": {
+          "value": "ON",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "开",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.off": {
+      "values": {
+        "en-US": {
+          "value": "OFF",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "关",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.unavailable": {
+      "values": {
+        "en-US": {
+          "value": "Not available",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "不可用",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.updating": {
+      "values": {
+        "en-US": {
+          "value": "Updating…",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "更新中…",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.requestFailed": {
+      "values": {
+        "en-US": {
+          "value": "Setting update failed",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "设置更新失败",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.changeFailed": {
+      "values": {
+        "en-US": {
+          "value": "Language change failed",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "语言切换失败",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.motionNotRequested": {
+      "values": {
+        "en-US": {
+          "value": "Motion tilt is not requested by this game",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "游戏未启用体感倾斜",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.motionActive": {
+      "values": {
+        "en-US": {
+          "value": "Motion tilt is active",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "体感倾斜已启用",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.swipeFallback": {
+      "values": {
+        "en-US": {
+          "value": "Using swipe fallback",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "使用滑动操作",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.musicEnabled": {
+      "values": {
+        "en-US": {
+          "value": "Music enabled",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "音乐已开启",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.musicStopped": {
+      "values": {
+        "en-US": {
+          "value": "Music stopped",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "音乐已关闭",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.sfxEnabled": {
+      "values": {
+        "en-US": {
+          "value": "Sound effects enabled",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "音效已开启",
+          "translated": true
+        }
+      }
+    },
+    "system:settings.sfxStopped": {
+      "values": {
+        "en-US": {
+          "value": "Sound effects stopped",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "音效已关闭",
+          "translated": true
+        }
+      }
+    },
+    "system:preload.codeText.start": {
+      "values": {
+        "en-US": {
+          "value": "Loading game data",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "正在加载游戏数据",
+          "translated": true
+        }
+      }
+    },
+    "system:preload.codeText.completed": {
+      "values": {
+        "en-US": {
+          "value": "Game data loaded",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "游戏数据已加载",
+          "translated": true
+        }
+      }
+    },
+    "system:preload.artAssets.start": {
+      "values": {
+        "en-US": {
+          "value": "Preparing visuals",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "正在准备画面",
+          "translated": true
+        }
+      }
+    },
+    "system:preload.artAssets.completed": {
+      "values": {
+        "en-US": {
+          "value": "Visuals ready",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "画面已就绪",
+          "translated": true
+        }
+      }
+    },
+    "system:preload.audioAssets.start": {
+      "values": {
+        "en-US": {
+          "value": "Preparing audio",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "正在准备音频",
+          "translated": true
+        }
+      }
+    },
+    "system:preload.audioAssets.completed": {
+      "values": {
+        "en-US": {
+          "value": "Audio ready",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "音频已就绪",
+          "translated": true
+        }
+      }
+    },
+    "system:sceneLoader.music": {
+      "values": {
+        "en-US": {
+          "value": "Preparing music",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "正在准备音乐",
+          "translated": true
+        }
+      }
+    },
+    "system:sceneLoader.sfx": {
+      "values": {
+        "en-US": {
+          "value": "Preparing sound effects",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "正在准备音效",
+          "translated": true
+        }
+      }
+    },
+    "system:sceneLoader.images": {
+      "values": {
+        "en-US": {
+          "value": "Preparing images",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "正在准备图片",
+          "translated": true
+        }
+      }
+    },
+    "system:sceneLoader.video": {
+      "values": {
+        "en-US": {
+          "value": "Preparing video",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "正在准备视频",
+          "translated": true
+        }
+      }
+    },
+    "system:sceneLoader.contentVoice": {
+      "values": {
+        "en-US": {
+          "value": "Preparing text and voice",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "正在准备文案与语音",
+          "translated": true
+        }
+      }
+    },
+    "system:sceneLoader.failed": {
+      "values": {
+        "en-US": {
+          "value": "Scene assets failed to load",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "场景资源加载失败",
+          "translated": true
+        }
+      }
+    },
+    "system:sceneLoader.retry": {
+      "values": {
+        "en-US": {
+          "value": "Retry",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "重试",
+          "translated": true
+        }
+      }
+    },
+    "system:sceneLoader.back": {
+      "values": {
+        "en-US": {
+          "value": "Back",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "返回",
+          "translated": true
+        }
+      }
+    },
+    "system:pause.title": {
+      "values": {
+        "en-US": {
+          "value": "Paused",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "已暂停",
+          "translated": true
+        }
+      }
+    },
+    "system:pause.resume": {
+      "values": {
+        "en-US": {
+          "value": "Resume",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "继续",
+          "translated": true
+        }
+      }
+    },
+    "system:pause.menu": {
+      "values": {
+        "en-US": {
+          "value": "Menu",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "菜单",
+          "translated": true
+        }
+      }
+    },
+    "system:result.complete": {
+      "values": {
+        "en-US": {
+          "value": "Complete",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "通关",
+          "translated": true
+        }
+      }
+    },
+    "system:result.incomplete": {
+      "values": {
+        "en-US": {
+          "value": "Incomplete",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "未通关",
+          "translated": true
+        }
+      }
+    },
+    "system:result.restart": {
+      "values": {
+        "en-US": {
+          "value": "Play Again",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "再来一局",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.title": {
+      "values": {
+        "en-US": {
+          "value": "Runtime Error",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "运行错误",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.retry": {
+      "values": {
+        "en-US": {
+          "value": "Retry",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "重试",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.retrying": {
+      "values": {
+        "en-US": {
+          "value": "Retrying…",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "重试中…",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.retryFailed": {
+      "values": {
+        "en-US": {
+          "value": "Retry Failed",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "重试失败",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.retryCopy": {
+      "values": {
+        "en-US": {
+          "value": "This round could not communicate with the App. Check the details below and retry.",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "本局未能与 App 完成通信。请核对以下信息，再重试。",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.startCopy": {
+      "values": {
+        "en-US": {
+          "value": "The App start authorization channel is unavailable. Online builds must run inside the App WebView or a host debug bridge.",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "无法连接 App 开局授权通道，当前运行已阻断。online 构建必须由 App WebView 或宿主调试桥运行。",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.pauseCopy": {
+      "values": {
+        "en-US": {
+          "value": "Pause or resume state could not sync with the App. Check the diagnostics below.",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "暂停或恢复状态无法与 App 同步，当前运行已阻断。请核对以下诊断信息。",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.settleCopy": {
+      "values": {
+        "en-US": {
+          "value": "This round cannot finish settlement. The App will close the current game; check the diagnostics below.",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "本局无法继续结算。App 将关闭当前游戏，请核对以下诊断信息。",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.phase": {
+      "values": {
+        "en-US": {
+          "value": "Phase",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "阶段",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.code": {
+      "values": {
+        "en-US": {
+          "value": "Error Code",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "错误代码",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.message": {
+      "values": {
+        "en-US": {
+          "value": "Error Message",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "错误信息",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.gameId": {
+      "values": {
+        "en-US": {
+          "value": "gameId",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "gameId",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.gameplayId": {
+      "values": {
+        "en-US": {
+          "value": "gameplayId",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "gameplayId",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.requestId": {
+      "values": {
+        "en-US": {
+          "value": "requestId",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "requestId",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.startPhase": {
+      "values": {
+        "en-US": {
+          "value": "Start Authorization",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "开局授权",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.pausePhase": {
+      "values": {
+        "en-US": {
+          "value": "Pause State",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "暂停状态",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.settlePhase": {
+      "values": {
+        "en-US": {
+          "value": "Final Settlement",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "终局结算",
+          "translated": true
+        }
+      }
+    },
+    "system:runtimeError.empty": {
+      "values": {
+        "en-US": {
+          "value": "—",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "—",
+          "translated": true
+        }
+      }
+    },
+    "system:init.ready": {
+      "values": {
+        "en-US": {
+          "value": "Ready",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "就绪",
+          "translated": true
+        }
+      }
+    },
+    "system:init.start": {
+      "values": {
+        "en-US": {
+          "value": "Start",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "开始",
+          "translated": true
+        }
+      }
+    },
+    "system:init.failed": {
+      "values": {
+        "en-US": {
+          "value": "Initialization Failed",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "初始化失败",
+          "translated": true
+        }
+      }
+    },
+    "system:init.runtimeFailed": {
+      "values": {
+        "en-US": {
+          "value": "Runtime failed: {{message}}",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "运行失败：{{message}}",
+          "translated": true
+        }
+      }
+    },
+    "game:metadata.title": {
+      "values": {
+        "en-US": {
+          "value": "Slot Pusher",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "推虎机",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.balance": {
+      "values": {
+        "en-US": {
+          "value": "COIN",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "金币",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.rewardAmount": {
+      "values": {
+        "en-US": {
+          "value": "+{{amount}}",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "+{{amount}}",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.winMultiplier": {
+      "values": {
+        "en-US": {
+          "value": "×{{multiplier}}",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "×{{multiplier}}",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.effectsPreview": {
+      "values": {
+        "en-US": {
+          "value": "Effects Test",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "特效测试",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.prizeChip": {
+      "values": {
+        "en-US": {
+          "value": "Chip",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "筹码",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.prizeBall": {
+      "values": {
+        "en-US": {
+          "value": "Strawberry Cake",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "草莓奶油球",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.prizeTower": {
+      "values": {
+        "en-US": {
+          "value": "Wheat Stack",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "麦穗金币塔",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.prizePremiumTower": {
+      "values": {
+        "en-US": {
+          "value": "Premium Stack",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "高奖麦穗币塔",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.prizeMitt": {
+      "values": {
+        "en-US": {
+          "value": "Oven Mitt",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "烘焙手套",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.prizeMittPair": {
+      "values": {
+        "en-US": {
+          "value": "Oven Mitts",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "一双烘焙手套",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.stake": {
+      "values": {
+        "en-US": {
+          "value": "BET",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "下注",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.spin": {
+      "values": {
+        "en-US": {
+          "value": "SPIN",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "开转",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.newGame": {
+      "values": {
+        "en-US": {
+          "value": "NEW GAME",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "新游戏",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.continue": {
+      "values": {
+        "en-US": {
+          "value": "CONTINUE",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "继续游戏",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.soundOn": {
+      "values": {
+        "en-US": {
+          "value": "SOUND ON",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "声音开",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.soundOff": {
+      "values": {
+        "en-US": {
+          "value": "SOUND OFF",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "声音关",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.language": {
+      "values": {
+        "en-US": {
+          "value": "中文",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "ENGLISH",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.rules": {
+      "values": {
+        "en-US": {
+          "value": "PAYTABLE",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "赔付表",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.closeRules": {
+      "values": {
+        "en-US": {
+          "value": "BACK",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "返回",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.empty": {
+      "values": {
+        "en-US": {
+          "value": "OUT OF COIN",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "金币不足",
+          "translated": true
+        }
+      }
+    },
+    "game:demo.running": {
+      "values": {
+        "en-US": {
+          "value": "Game in progress",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "游戏进行中",
+          "translated": true
+        }
+      }
+    },
+    "game:demo.completeRound": {
+      "values": {
+        "en-US": {
+          "value": "Finish round",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "结束本局",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.pause": {
+      "values": {
+        "en-US": {
+          "value": "PAUSE",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "暂停",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.settings": {
+      "values": {
+        "en-US": {
+          "value": "SETTINGS",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "设置",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.reserve": {
+      "values": {
+        "en-US": {
+          "value": "RESERVE",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "储币",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.insert": {
+      "values": {
+        "en-US": {
+          "value": "INSERT",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "投币",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.hold": {
+      "values": {
+        "en-US": {
+          "value": "HOLD",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "留币",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.busted": {
+      "values": {
+        "en-US": {
+          "value": "BUSTED!",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "抓到了！",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.caughtTicket": {
+      "values": {
+        "en-US": {
+          "value": "SHAKE CITATION",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "摇机罚单",
+          "translated": true
+        }
+      }
+    },
+    "game:slot.finalTitle": {
+      "values": {
+        "en-US": {
+          "value": "Game Over",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "游戏结束",
+          "translated": true
+        }
+      }
+    },
+    "game:cashout.complete": {
+      "values": {
+        "en-US": {
+          "value": "Cash Out Complete",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "结算完成",
+          "translated": true
+        }
+      }
+    },
+    "game:cashout.action": {
+      "values": {
+        "en-US": {
+          "value": "CASH OUT",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "结算",
+          "translated": true
+        }
+      }
+    },
+    "game:cashout.title": {
+      "values": {
+        "en-US": {
+          "value": "CASH OUT?",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "确认结算？",
+          "translated": true
+        }
+      }
+    },
+    "game:cashout.confirm": {
+      "values": {
+        "en-US": {
+          "value": "CONFIRM",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "确认",
+          "translated": true
+        }
+      }
+    },
+    "game:cashout.cancel": {
+      "values": {
+        "en-US": {
+          "value": "CANCEL",
+          "translated": true
+        },
+        "zh-CN": {
+          "value": "取消",
+          "translated": true
+        }
+      }
+    }
+  }
+}
