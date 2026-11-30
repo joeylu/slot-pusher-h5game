@@ -1,0 +1,161 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior: none;
+}
+
+body {
+  position: fixed;
+  inset: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #1b100a;
+  color: #f7f2e8;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.start-screen {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 18px;
+  padding: max(24px, env(safe-area-inset-top)) 24px max(24px, env(safe-area-inset-bottom));
+  background: radial-gradient(ellipse at 50% 42%, #4b2d19 0%, #2a180f 58%, #170d08 100%);
+}
+
+.game-ready {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 24px;
+  place-items: center;
+  padding: max(32px, env(safe-area-inset-top)) 24px max(32px, env(safe-area-inset-bottom));
+  text-align: center;
+  background: linear-gradient(180deg, #101418 0%, #1f332a 58%, #3b3722 100%);
+}
+
+.start-screen__header {
+  min-height: 96px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  text-align: center;
+}
+
+.start-screen__title {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.game-ready__title {
+  width: min(100%, 760px);
+  margin: 0;
+  align-self: end;
+  font-size: 38px;
+  line-height: 1.08;
+  font-weight: 850;
+  letter-spacing: 0;
+}
+
+.game-stage {
+  width: min(100%, calc((100vh - 210px) * 9 / 16));
+  max-height: 100%;
+  aspect-ratio: 9 / 16;
+  justify-self: center;
+  align-self: center;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(247, 242, 232, 0.24);
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.game-stage canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  touch-action: none;
+}
+
+.game-stage__copy,
+.mvp-round__label {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.start-screen__button,
+.game-ready__button,
+.mvp-round__button {
+  width: min(100%, 420px);
+  min-height: 56px;
+  justify-self: center;
+  border: 0;
+  border-radius: 8px;
+  background: #f0b84f;
+  color: #15110a;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.mvp-round {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  gap: 16px;
+  place-items: center;
+  text-align: center;
+  padding: 24px;
+  background: #14191c;
+}
+
+.fatal-error,
+.bridge-error {
+  width: 100%;
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  color: #ffeded;
+  background: #4b1212;
+  white-space: pre-wrap;
+}
+
+.slot-pile-stage {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #1b100a;
+}
+
+.slot-pile-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  touch-action: manipulation;
+}
+
+@media (min-aspect-ratio: 1/1) and (pointer: fine) {
+  .slot-pile-stage canvas {
+    width: auto;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+}
