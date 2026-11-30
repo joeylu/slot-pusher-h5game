@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 3,
+  "defaultLocale": "en-US",
+  "fallbackLocale": "en-US",
+  "namespaces": [
+    "system",
+    "game"
+  ],
+  "databaseUrl": "./geminants-preload/code-text/localization.entries.json",
+  "metadataUrl": "./geminants-preload/code-text/localized-meta.json",
+  "locales": [
+    {
+      "locale": "en-US",
+      "nativeName": "American English",
+      "direction": "ltr"
+    },
+    {
+      "locale": "zh-CN",
+      "nativeName": "中文（中国）",
+      "direction": "ltr"
+    }
+  ]
+}

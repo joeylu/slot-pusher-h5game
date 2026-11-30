@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "entryScene": "gameplay",
+  "scenes": {
+    "gameplay": {
+      "retention": "session",
+      "music": [
+        {
+          "alias": "arcade.music-cabinet",
+          "src": "./arcade-audio/music-cabinet.wav"
+        },
+        {
+          "alias": "arcade.music-table",
+          "src": "./arcade-audio/music-table.wav"
+        }
+      ],
+      "sfx": [
+        {
+          "alias": "arcade.select",
+          "src": "./arcade-audio/select.wav"
+        },
+        {
+          "alias": "arcade.pull",
+          "src": "./arcade-audio/pull.wav"
+        },
+        {
+          "alias": "arcade.stop",
+          "src": "./arcade-audio/stop.wav"
+        },
+        {
+          "alias": "arcade.cover",
+          "src": "./arcade-audio/cover.wav"
+        },
+        {
+          "alias": "arcade.coin",
+          "src": "./arcade-audio/coin.wav"
+        },
+        {
+          "alias": "arcade.land",
+          "src": "./arcade-audio/land.wav"
+        },
+        {
+          "alias": "arcade.tray",
+          "src": "./arcade-audio/tray.wav"
+        },
+        {
+          "alias": "arcade.collect",
+          "src": "./arcade-audio/collect.wav"
+        },
+        {
+          "alias": "arcade.chase",
+          "src": "./arcade-audio/chase.wav"
+        },
+        {
+          "alias": "arcade.win",
+          "src": "./arcade-audio/win.wav"
+        },
+        {
+          "alias": "arcade.jackpot",
+          "src": "./arcade-audio/jackpot.wav"
+        },
+        {
+          "alias": "arcade.strike",
+          "src": "./arcade-audio/strike.wav"
+        },
+        {
+          "alias": "arcade.bounce",
+          "src": "./arcade-audio/bounce.wav"
+        },
+        {
+          "alias": "arcade.vent",
+          "src": "./arcade-audio/vent.wav"
+        },
+        {
+          "alias": "arcade.break",
+          "src": "./arcade-audio/break.wav"
+        },
+        {
+          "alias": "arcade.ball",
+          "src": "./arcade-audio/ball.wav"
+        },
+        {
+          "alias": "arcade.busted-alarm",
+          "src": "./arcade-audio/busted-alarm.wav"
+        },
+        {
+          "alias": "arcade.busted-result",
+          "src": "./arcade-audio/busted-result.wav"
+        },
+        {
+          "alias": "arcade.chip",
+          "src": "./arcade-audio/chip.wav"
+        },
+        {
+          "alias": "arcade.continue",
+          "src": "./arcade-audio/continue.wav"
+        },
+        {
+          "alias": "arcade.cover-close",
+          "src": "./arcade-audio/cover-close.wav"
+        },
+        {
+          "alias": "arcade.gate-hit",
+          "src": "./arcade-audio/gate-hit.wav"
+        },
+        {
+          "alias": "arcade.gate-open",
+          "src": "./arcade-audio/gate-open.wav"
+        },
+        {
+          "alias": "arcade.insert",
+          "src": "./arcade-audio/insert.wav"
+        },
+        {
+          "alias": "arcade.key-first",
+          "src": "./arcade-audio/key-first.wav"
+        },
+        {
+          "alias": "arcade.key-pair",
+          "src": "./arcade-audio/key-pair.wav"
+        },
+        {
+          "alias": "arcade.knock-heavy",
+          "src": "./arcade-audio/knock-heavy.wav"
+        },
+        {
+          "alias": "arcade.knock-light",
+          "src": "./arcade-audio/knock-light.wav"
+        },
+        {
+          "alias": "arcade.knock-mid",
+          "src": "./arcade-audio/knock-mid.wav"
+        },
+        {
+          "alias": "arcade.land-alt",
+          "src": "./arcade-audio/land-alt.wav"
+        },
+        {
+          "alias": "arcade.land-batch",
+          "src": "./arcade-audio/land-batch.wav"
+        },
+        {
+          "alias": "arcade.land-soft",
+          "src": "./arcade-audio/land-soft.wav"
+        },
+        {
+          "alias": "arcade.magnet-in",
+          "src": "./arcade-audio/magnet-in.wav"
+        },
+        {
+          "alias": "arcade.magnet-out",
+          "src": "./arcade-audio/magnet-out.wav"
+        },
+        {
+          "alias": "arcade.motor-back",
+          "src": "./arcade-audio/motor-back.wav"
+        },
+        {
+          "alias": "arcade.motor-forward",
+          "src": "./arcade-audio/motor-forward.wav"
+        },
+        {
+          "alias": "arcade.motor-stop",
+          "src": "./arcade-audio/motor-stop.wav"
+        },
+        {
+          "alias": "arcade.reel-last",
+          "src": "./arcade-audio/reel-last.wav"
+        },
+        {
+          "alias": "arcade.reel-miss",
+          "src": "./arcade-audio/reel-miss.wav"
+        },
+        {
+          "alias": "arcade.reel-run",
+          "src": "./arcade-audio/reel-run.wav"
+        },
+        {
+          "alias": "arcade.reserve-full",
+          "src": "./arcade-audio/reserve-full.wav"
+        },
+        {
+          "alias": "arcade.restart",
+          "src": "./arcade-audio/restart.wav"
+        },
+        {
+          "alias": "arcade.result-cash",
+          "src": "./arcade-audio/result-cash.wav"
+        },
+        {
+          "alias": "arcade.result-empty",
+          "src": "./arcade-audio/result-empty.wav"
+        },
+        {
+          "alias": "arcade.shake",
+          "src": "./arcade-audio/shake.wav"
+        },
+        {
+          "alias": "arcade.spill",
+          "src": "./arcade-audio/spill.wav"
+        },
+        {
+          "alias": "arcade.start",
+          "src": "./arcade-audio/start.wav"
+        },
+        {
+          "alias": "arcade.tower",
+          "src": "./arcade-audio/tower.wav"
+        },
+        {
+          "alias": "arcade.ui-close",
+          "src": "./arcade-audio/ui-close.wav"
+        },
+        {
+          "alias": "arcade.ui-open",
+          "src": "./arcade-audio/ui-open.wav"
+        },
+        {
+          "alias": "arcade.vault-unlock",
+          "src": "./arcade-audio/vault-unlock.wav"
+        },
+        {
+          "alias": "arcade.wallet-final",
+          "src": "./arcade-audio/wallet-final.wav"
+        },
+        {
+          "alias": "arcade.win-big",
+          "src": "./arcade-audio/win-big.wav"
+        },
+        {
+          "alias": "arcade.win-medium",
+          "src": "./arcade-audio/win-medium.wav"
+        },
+        {
+          "alias": "arcade.gate-charge",
+          "src": "./arcade-audio/gate-charge.wav"
+        },
+        {
+          "alias": "arcade.payline",
+          "src": "./arcade-audio/payline.wav"
+        },
+        {
+          "alias": "arcade.shake-coins",
+          "src": "./arcade-audio/shake-coins.wav"
+        },
+        {
+          "alias": "arcade.shake-metal",
+          "src": "./arcade-audio/shake-metal.wav"
+        },
+        {
+          "alias": "arcade.tower-premium",
+          "src": "./arcade-audio/tower-premium.wav"
+        },
+        {
+          "alias": "arcade.vault-slam",
+          "src": "./arcade-audio/vault-slam.wav"
+        },
+        {
+          "alias": "arcade.cash-confirm",
+          "src": "./arcade-audio/cash-confirm.wav"
+        },
+        {
+          "alias": "arcade.cash-save-error",
+          "src": "./arcade-audio/cash-save-error.wav"
+        },
+        {
+          "alias": "arcade.ui-resume",
+          "src": "./arcade-audio/ui-resume.wav"
+        },
+        {
+          "alias": "arcade.wallet-major",
+          "src": "./arcade-audio/wallet-major.wav"
+        },
+        {
+          "alias": "arcade.wallet-small",
+          "src": "./arcade-audio/wallet-small.wav"
+        },
+        {
+          "alias": "arcade.reel-gear-fast",
+          "src": "./arcade-audio/reel-gear-fast.wav"
+        },
+        {
+          "alias": "arcade.reel-gear-mid",
+          "src": "./arcade-audio/reel-gear-mid.wav"
+        },
+        {
+          "alias": "arcade.reel-stop-middle",
+          "src": "./arcade-audio/reel-stop-middle.wav"
+        },
+        {
+          "alias": "arcade.reel-miss-drop",
+          "src": "./arcade-audio/reel-miss-drop.wav"
+        },
+        {
+          "alias": "arcade.win-common-hit",
+          "src": "./arcade-audio/win-common-hit.wav"
+        },
+        {
+          "alias": "arcade.win-premium-hit",
+          "src": "./arcade-audio/win-premium-hit.wav"
+        },
+        {
+          "alias": "arcade.win-chord-mid",
+          "src": "./arcade-audio/win-chord-mid.wav"
+        },
+        {
+          "alias": "arcade.win-chord-big",
+          "src": "./arcade-audio/win-chord-big.wav"
+        },
+        {
+          "alias": "arcade.win-chord-jackpot",
+          "src": "./arcade-audio/win-chord-jackpot.wav"
+        },
+        {
+          "alias": "arcade.ribbon-pop",
+          "src": "./arcade-audio/ribbon-pop.wav"
+        },
+        {
+          "alias": "arcade.ribbon-grand",
+          "src": "./arcade-audio/ribbon-grand.wav"
+        },
+        {
+          "alias": "arcade.insert-few",
+          "src": "./arcade-audio/insert-few.wav"
+        },
+        {
+          "alias": "arcade.insert-many",
+          "src": "./arcade-audio/insert-many.wav"
+        },
+        {
+          "alias": "arcade.motor-pressure",
+          "src": "./arcade-audio/motor-pressure.wav"
+        },
+        {
+          "alias": "arcade.push-empty",
+          "src": "./arcade-audio/push-empty.wav"
+        },
+        {
+          "alias": "arcade.push-spill-only",
+          "src": "./arcade-audio/push-spill-only.wav"
+        },
+        {
+          "alias": "arcade.push-one",
+          "src": "./arcade-audio/push-one.wav"
+        },
+        {
+          "alias": "arcade.push-few",
+          "src": "./arcade-audio/push-few.wav"
+        },
+        {
+          "alias": "arcade.push-many",
+          "src": "./arcade-audio/push-many.wav"
+        },
+        {
+          "alias": "arcade.ball-roll",
+          "src": "./arcade-audio/ball-roll.wav"
+        },
+        {
+          "alias": "arcade.tower-catch",
+          "src": "./arcade-audio/tower-catch.wav"
+        }
+      ],
+      "images": [],
+      "video": [],
+      "contentVoice": {
+        "translationKeys": [],
+        "voice": []
+      }
+    }
+  }
+}
