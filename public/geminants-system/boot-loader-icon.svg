@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .ring { transform-origin: 32px 32px; animation: spin .8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .ring { animation-duration: 1.8s; } }
+  </style>
+  <circle cx="32" cy="32" r="26" fill="#2c180e" stroke="#6e4a2b" stroke-width="3" />
+  <path d="M20 43V29l4-6h4v-5h8v5h4l4 6v14z" fill="#17100a" stroke="#1a0e08" stroke-width="4" />
+  <path d="M21 42V29l5-6h3v-5h6v5h3l5 6v13z" fill="#474326" stroke="#b57a43" stroke-width="2" />
+  <path d="M25 38v-7l4-4h6l4 4v7z" fill="#6b3118" stroke="#e69746" stroke-width="2" />
+  <path d="M27 34l2-2h6l2 2v2H27z" fill="#ffc46b" />
+  <path d="M24 43h16v3H24z" fill="#a66337" />
+  <path class="ring" d="M32 6a26 26 0 0 1 26 26" fill="none" stroke="#ffbd56" stroke-linecap="round" stroke-width="4" />
+</svg>
